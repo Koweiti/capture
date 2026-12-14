@@ -1,4 +1,5 @@
 src
 wrangler.jsonc
+worker.js
 .git
 README.md
